@@ -1,0 +1,1 @@
+![prototype](https://github.com/zhuyie/CS690-FinalProject/blob/main/images/prototype.png)
