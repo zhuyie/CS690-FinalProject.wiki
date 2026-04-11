@@ -78,3 +78,9 @@ This prioritization follows a **MoSCoW** (Must have, Should have, Could have, Wo
 | **P2 (Medium)** | **FR5, FR6** | Functional | Budget setup and progress indicators depend on categorized spending data. |
 | **P3 (Low)** | **UC5: View Critical Alerts** | Use Case | Alerts add value, but they depend on bill and budget data being available first. |
 | **P3 (Low)** | **FR9, FR10, FR11** | Functional | Due-date flags, liquidity checks, and budget warnings are derivative features built on earlier requirements. |
+
+---
+
+## Prototype
+
+* [See Prototype](https://github.com/zhuyie/CS690-FinalProject/wiki/Prototype)
