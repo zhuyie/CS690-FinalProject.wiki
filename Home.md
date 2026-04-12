@@ -84,3 +84,7 @@ This prioritization follows a **MoSCoW** (Must have, Should have, Could have, Wo
 ## Prototype
 
 * [See Prototype](https://github.com/zhuyie/CS690-FinalProject/wiki/Prototype)
+
+## Domain Model
+
+* [See Domain Model](https://github.com/zhuyie/CS690-FinalProject/wiki/Domain-Model)
