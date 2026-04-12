@@ -88,3 +88,7 @@ This prioritization follows a **MoSCoW** (Must have, Should have, Could have, Wo
 ## Domain Model
 
 * [See Domain-Model](https://github.com/zhuyie/CS690-FinalProject/wiki/Domain‐Model)
+
+## Architecture
+
+* [See Architecture](https://github.com/zhuyie/CS690-FinalProject/wiki/Architecture)
