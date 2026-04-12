@@ -92,3 +92,7 @@ This prioritization follows a **MoSCoW** (Must have, Should have, Could have, Wo
 ## Architecture
 
 * [See Architecture](https://github.com/zhuyie/CS690-FinalProject/wiki/Architecture)
+
+## Activity Diagrams
+
+* [See Activity-Diagrams](https://github.com/zhuyie/CS690-FinalProject/wiki/Activity%E2%80%90Diagrams)
